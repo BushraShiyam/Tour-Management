@@ -1,0 +1,12 @@
+User Name    :Kawishka
+Password    : 1234
+Full name    : kawishka rathnayake
+Date of Birth: 2008-09-09
+Contact No   : 0998909890
+Email        :kawishkarathnayak@gmail.com
+Country      :ITALY
+No:of people :1
+No:of Days   : 1
+Hotel Type   : 2 star
+Total cost   : 40000.0
+......................................................................
